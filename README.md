@@ -1,4 +1,4 @@
-# Earthquake Resistant Design and Seismic Analysis of RCC Building
+# Analysis and Design for Earthquake Resistant Structures
 
 ## Seismic Analysis and Design of G+4 RCC Building
 
