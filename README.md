@@ -2,7 +2,17 @@
 
 ## Seismic Analysis and Design of G+4 RCC Building
 
-**Project:** Earthquake Resistant Design and Seismic Analysis of G+4 RCC Building  
+
+**Institute:** IIT Mandi  
+**Faculty:** Prof. shivang Shekhar
+
+### Team Members
+- Jyoti Prakash
+- Nikhil
+  
+---
+
+**Project:** Earthquake Resistant Design and Seismic Analysis of G+4 RCC Building    
 **Location:** Srinagar, Jammu & Kashmir  
 **Seismic Zone:** Zone V  
 **Software:** SAP2000, Microsoft Excel  
